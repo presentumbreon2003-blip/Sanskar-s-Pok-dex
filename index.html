@@ -81,6 +81,28 @@
   }
   @keyframes appIn { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
+  .creator-credit {
+    background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
+    color: #fff; text-align: center; padding: 22px 16px 18px;
+    border-bottom: 4px solid var(--gold); position: relative; overflow: hidden;
+  }
+  .creator-credit::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background-image: radial-gradient(circle at 8px 8px, rgba(255,255,255,.15) 2.4px, transparent 3px);
+    background-size: 22px 22px;
+  }
+  .creator-credit h1 {
+    position: relative; z-index: 1; margin: 0;
+    font-family: 'Baloo 2', sans-serif; font-size: clamp(21px, 6vw, 28px);
+    line-height: 1.15; font-weight: 800; letter-spacing: .2px;
+    text-shadow: 0 2px 4px rgba(0,0,0,.22);
+  }
+  .creator-credit p {
+    position: relative; z-index: 1; margin: 5px 0 0;
+    color: rgba(255,255,255,.92); font-size: 12px; font-weight: 800;
+    letter-spacing: 1.2px; text-transform: uppercase;
+  }
+
   .appbar {
     background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
     padding: 16px 18px; display: flex; align-items: center; gap: 10px;
@@ -271,6 +293,10 @@
 <div class="ground"></div>
 
 <div class="app">
+  <header class="creator-credit">
+    <h1>Made by Sanskar Anand Sonawane</h1>
+    <p>Pokédex Creator</p>
+  </header>
   <div class="appbar">
     <div class="ball-icon"></div>
     <span class="appbar-title">Pokédex</span>
