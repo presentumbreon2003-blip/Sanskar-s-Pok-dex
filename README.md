@@ -1,4 +1,4 @@
-# Pokédex
+# Sanskar's Pokédex
 
 A fast, installable Pokédex web app. Search any Pokémon by name or number to see its stats, type matchups, abilities, moves and in-game cry, or browse all of them page by page.
 
