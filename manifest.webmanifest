@@ -1,6 +1,6 @@
 {
-  "name": "Pokédex",
-  "short_name": "Pokédex",
+  "name": "Sanskar's Pokédex",
+  "short_name": "Sanskar's Pokédex",
   "description": "Search any Pokémon: stats, type matchups, moves and cries.",
   "id": "./",
   "start_url": "./",
